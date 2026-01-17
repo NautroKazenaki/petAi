@@ -1,0 +1,29 @@
+# PyTorch with CUDA support
+# Install separately with: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# YOLO and Computer Vision
+ultralytics==8.1.10
+opencv-python==4.9.0.80
+Pillow==10.2.0
+
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Data processing
+numpy==1.26.3
+pandas==2.2.0
+
+# Visualization and monitoring
+tensorboard==2.15.1
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# ONNX export support
+onnx==1.15.0
+onnxruntime-gpu==1.17.0
+
+# Jupyter for notebooks
+jupyter==1.0.0
+ipykernel==6.29.0
